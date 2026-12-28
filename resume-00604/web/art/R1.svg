@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8bdfd9"/><stop offset="1" stop-color="#ddf8ce"/></linearGradient>
+    <linearGradient id="sea" x2=".2" y2="1"><stop stop-color="#2ac1bc"/><stop offset="1" stop-color="#017b9c"/></linearGradient>
+    <path id="wave" fill="none" stroke="#bcfdee" stroke-width="4" stroke-linecap="round" d="M0 0H42M56 0H67"/>
+    <g id="windows" fill="#124680"><rect width="16" height="13" rx="2"/><rect x="22" width="16" height="13" rx="2"/><rect x="44" width="16" height="13" rx="2"/><rect x="66" width="16" height="13" rx="2"/><rect x="88" width="16" height="13" rx="2"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H400V280H0Z"/>
+  <circle cx="278" cy="82" r="54" fill="#ffdf79"/>
+  <path d="M0 114Q56 76 136 124Q218 144 287 99Q357 57 400 73V160H0Z" fill="#66c5af"/>
+  <path d="M232 148L270 122L279 122V102H296V121H310V87H326V115H339V57H348V50H354V57H362V113H377V77H400V148Z" fill="#1e9897"/>
+  <path fill="#0d8d91" d="M0 101H18V82H47V113H76V72H102V117H132V92H152V147H0Z"/>
+  <path fill="url(#sea)" d="M0 145H400V280H0Z"/>
+  <g opacity=".7"><use href="#wave" x="-15" y="167"/><use href="#wave" x="46" y="246"/><use href="#wave" x="315" y="161"/><use href="#wave" x="326" y="196"/><use href="#wave" x="272" y="233"/><use href="#wave" x="169" y="258"/></g>
+  <g fill="none" stroke="white" stroke-width="4" stroke-linecap="round"><path d="M-8 90L54 48L104 62L170 23L229 46L311 21" stroke-dasharray="7 8"/><g fill="#117d8d"><circle cx="54" cy="48" r="7"/><circle cx="104" cy="62" r="7"/><circle cx="170" cy="23" r="7"/><circle cx="229" cy="46" r="7"/><circle cx="311" cy="21" r="7"/></g></g>
+  <path fill="#45d2bd" d="M0 202Q83 196 218 209L355 215L191 225L0 214Z"/>
+  <path d="M193 125V68" stroke="#173767" stroke-width="5"/><path fill="#ff673f" d="M191 68L151 81L191 89Z"/>
+  <path d="M98 143H120V109H242L261 143H286V180H98Z" fill="#fffdf2"/>
+  <path fill="#fc774f" d="M88 133H263V141H88ZM113 101H246V110H113Z"/>
+  <use href="#windows" x="132" y="115"/><use href="#windows" x="111" y="149"/>
+  <path fill="#13457c" d="M242 149H275V162H242ZM78 169H323L289 207H104Z"/>
+  <path fill="#ff764a" d="M91 189H305L297 198H97Z"/>
+  <path fill="#fff" d="M0 208Q79 188 152 205T282 205Q301 193 313 210L361 212L271 217L166 213L96 211Z"/>
+  <circle fill="none" stroke="#ff8351" cx="229" cy="165" r="11" stroke-width="6"/>
+  <path d="M243 77Q251 77 256 83Q263 75 271 76M284 59Q291 59 294 65Q300 59 308 59" fill="none" stroke="#164477" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

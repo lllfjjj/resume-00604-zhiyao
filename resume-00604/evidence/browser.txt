@@ -1,0 +1,27 @@
+Node v22.22.2 Playwright Core 1.66.1 win32 10.0.26300 x64
+chrome 159.0.8154.113 offline / file: / fresh contexts
+PASS chrome 1440x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 390x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 320x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 375x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 600x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 601x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 768x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 900x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 901x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 1024x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome 1280x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS chrome page/console errors = 0 non-file page requests = 0
+edge 159.0.4402.78 offline / file: / fresh contexts
+PASS edge 1440x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 390x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 320x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 375x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 600x844 touch + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 601x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 768x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 900x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 901x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 1024x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge 1280x960 mouse + keyboard / 3:15 > data 2:10 > research 2:12 > interaction 2:10 > all / state, labels, layout, reload
+PASS edge page/console errors = 0 non-file page requests = 0

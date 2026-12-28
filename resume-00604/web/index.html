@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>沈知遥 · 交互设计师</title>
+  <link rel="icon" href="art/mark.svg">
+  <link rel="stylesheet" href="screen.css">
+  <link rel="stylesheet" href="print.css" media="print">
+  <script defer src="content.js"></script>
+  <script defer src="months.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="A4">
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9.4 9.4 0 0 1 10 3a9.4 9.4 0 1 0 11 11Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6.5 6.5M17.5 17.5L19 19M5 19L6.5 17.5M17.5 6.5L19 5"/></symbol>
+    <symbol id="printer" viewBox="0 0 24 24"><path d="M6 9V3H18V9M6 18H4Q2 18 2 16V11Q2 9 4 9H20Q22 9 22 11V16Q22 18 20 18H18M6 14H18V21H6ZM18 12H19"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19.6 9.8Q19.6 14.3 12 21.5Q4.4 14.3 4.4 9.8a7.6 7.6 0 0 1 15.2 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M3 7L12 13L21 7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="M1.5 9L12 4L22.5 9L12 14ZM5 11V17Q12 22 19 17V11M22 9V16"/></symbol>
+    <symbol id="tool" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.7"/><rect x="3" y="14" width="7" height="7" rx="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.7"/><circle cx="17.5" cy="6.5" r="3.5"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11V16M12 7.6V8"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M6 9L12 15L18 9"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12H21"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="wrap tools">
+      <div class="brand"><img src="art/mark.svg" alt="" width="36" height="36"><span>Zhiyao Shen</span><span class="brand-sub" data-t="resume"></span></div>
+      <div class="actions">
+        <button type="button" id="lang"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span data-t="language"></span></button>
+        <button type="button" id="theme"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+        <button type="button" id="print"><svg class="icon" aria-hidden="true"><use href="#printer"/></svg><span data-t="print"></span></button>
+      </div>
+    </div>
+  </header>
+  <noscript>请启用 JavaScript 后重新打开本地文件。 Enable JavaScript and reopen the file.</noscript>
+  <main class="wrap sheet">
+    <section class="profile" aria-labelledby="name">
+      <div class="cover"><img src="art/skyline.svg" alt=""></div>
+      <div class="bio">
+        <img class="avatar" src="art/portrait.svg" alt="" width="102" height="102">
+        <div class="who"><h1 id="name"></h1><p class="role" id="role"></p></div>
+        <p id="intro"></p>
+        <div class="contact">
+          <p><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span id="place"></span></p>
+          <p><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span id="email"></span></p>
+        </div>
+      </div>
+      <div class="background">
+        <div class="school">
+          <h2><svg class="icon" aria-hidden="true"><use href="#cap"/></svg><span data-t="education"></span></h2>
+          <p id="college"></p><p id="study"></p><p id="when"></p>
+        </div>
+        <div class="skills">
+          <h2><svg class="icon" aria-hidden="true"><use href="#tool"/></svg><span data-t="tools"></span></h2>
+          <ul id="tools"></ul>
+        </div>
+      </div>
+    </section>
+    <section class="work" aria-labelledby="heading">
+      <div class="headline">
+        <h2 id="heading" data-t="experience"></h2>
+        <div class="summary">
+          <span id="total" role="status" aria-atomic="true"></span>
+          <button type="button" id="explain" aria-controls="calculation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#info"/></svg></button>
+        </div>
+      </div>
+      <div id="calculation" hidden>
+        <div class="months" aria-hidden="true"></div>
+        <div class="ends" aria-hidden="true"></div>
+        <p id="method"></p>
+      </div>
+      <div class="filters" role="group" id="filters"></div>
+      <p id="paper-filter"></p>
+      <div id="timeline"></div>
+    </section>
+    <footer><span data-t="fiction"></span><span class="edition">ZY &nbsp; / &nbsp; 2025.06</span></footer>
+  </main>
+  <template id="project-template">
+    <article class="project">
+      <div class="row">
+        <div class="content">
+          <div class="meta"><span class="code"></span><span class="date"></span></div>
+          <h3></h3>
+          <p class="description"></p>
+          <div class="card-foot">
+            <ul class="tags"></ul>
+            <button type="button" class="toggle"><span></span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
+          </div>
+        </div>
+        <img class="art" width="400" height="280" alt="">
+      </div>
+      <section class="evidence" hidden>
+        <div><h4></h4><p></p></div>
+        <table><caption data-t="sample"></caption><thead></thead><tbody></tbody></table>
+      </section>
+    </article>
+  </template>
+</body>
+</html>

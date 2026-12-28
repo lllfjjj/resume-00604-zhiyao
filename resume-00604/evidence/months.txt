@@ -1,0 +1,19 @@
+PASS  R1 + R2 + R3 = 15
+PASS  Data (R1 + R3) = 10
+PASS  R1 only = 7
+PASS  R2 only (across years) = 7
+PASS  R3 only = 3
+PASS  R1 + R2 (two months shared) = 12
+PASS  R2 + R3 (one month gap) = 10
+PASS  Unsorted = 15
+PASS  Empty = 0
+PASS  One inclusive month = 1
+PASS  Identical ranges = 7
+PASS  Contained ranges = 7
+PASS  Shared endpoint = 8
+PASS  Adjacent across years = 2
+PASS  Bridge two ranges = 11
+PASS  First to last supported month = 119988
+PASS  Invalid inputs rejected = 43
+PASS  Set oracle comparisons = 2000 (seed 604)
+PASS  Inputs unchanged for all 2016 valid cases

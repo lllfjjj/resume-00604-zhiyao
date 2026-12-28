@@ -1,0 +1,97 @@
+Python 3.13.9 PyMuPDF 2.1 pypdf 6.19.0
+SEARCH chrome-data.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS chrome-data.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+SEARCH chrome-narrow.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS chrome-narrow.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS chrome-all-zh.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS chrome-all-en.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+SEARCH edge-data.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS edge-data.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+SEARCH edge-narrow.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS edge-narrow.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS edge-all-zh.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS edge-all-en.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS 8 retained PDFs
+PASS chrome_zh_all_none.pdf 1 page 594.96 841.92 pt all 321 15 open none content and text bounds OK
+PASS chrome_zh_all_3.pdf 1 page 594.96 841.92 pt all 321 15 open 3 content and text bounds OK
+PASS chrome_zh_all_2.pdf 1 page 594.96 841.92 pt all 321 15 open 2 content and text bounds OK
+PASS chrome_zh_all_32.pdf 1 page 594.96 841.92 pt all 321 15 open 32 content and text bounds OK
+PASS chrome_zh_all_1.pdf 1 page 594.96 841.92 pt all 321 15 open 1 content and text bounds OK
+PASS chrome_zh_all_31.pdf 1 page 594.96 841.92 pt all 321 15 open 31 content and text bounds OK
+PASS chrome_zh_all_21.pdf 1 page 594.96 841.92 pt all 321 15 open 21 content and text bounds OK
+PASS chrome_zh_all_321.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS chrome_zh_data_none.pdf 1 page 594.96 841.92 pt data 31 10 open none content and text bounds OK
+PASS chrome_zh_data_3.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS chrome_zh_data_1.pdf 1 page 594.96 841.92 pt data 31 10 open 1 content and text bounds OK
+PASS chrome_zh_data_31.pdf 1 page 594.96 841.92 pt data 31 10 open 31 content and text bounds OK
+PASS chrome_zh_research_none.pdf 1 page 594.96 841.92 pt research 21 12 open none content and text bounds OK
+PASS chrome_zh_research_2.pdf 1 page 594.96 841.92 pt research 21 12 open 2 content and text bounds OK
+PASS chrome_zh_research_1.pdf 1 page 594.96 841.92 pt research 21 12 open 1 content and text bounds OK
+PASS chrome_zh_research_21.pdf 1 page 594.96 841.92 pt research 21 12 open 21 content and text bounds OK
+PASS chrome_zh_interaction_none.pdf 1 page 594.96 841.92 pt interaction 32 10 open none content and text bounds OK
+PASS chrome_zh_interaction_3.pdf 1 page 594.96 841.92 pt interaction 32 10 open 3 content and text bounds OK
+PASS chrome_zh_interaction_2.pdf 1 page 594.96 841.92 pt interaction 32 10 open 2 content and text bounds OK
+PASS chrome_zh_interaction_32.pdf 1 page 594.96 841.92 pt interaction 32 10 open 32 content and text bounds OK
+PASS chrome_en_all_none.pdf 1 page 594.96 841.92 pt all 321 15 open none content and text bounds OK
+PASS chrome_en_all_3.pdf 1 page 594.96 841.92 pt all 321 15 open 3 content and text bounds OK
+PASS chrome_en_all_2.pdf 1 page 594.96 841.92 pt all 321 15 open 2 content and text bounds OK
+PASS chrome_en_all_32.pdf 1 page 594.96 841.92 pt all 321 15 open 32 content and text bounds OK
+PASS chrome_en_all_1.pdf 1 page 594.96 841.92 pt all 321 15 open 1 content and text bounds OK
+PASS chrome_en_all_31.pdf 1 page 594.96 841.92 pt all 321 15 open 31 content and text bounds OK
+PASS chrome_en_all_21.pdf 1 page 594.96 841.92 pt all 321 15 open 21 content and text bounds OK
+PASS chrome_en_all_321.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS chrome_en_data_none.pdf 1 page 594.96 841.92 pt data 31 10 open none content and text bounds OK
+SEARCH chrome_en_data_3.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS chrome_en_data_3.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS chrome_en_data_1.pdf 1 page 594.96 841.92 pt data 31 10 open 1 content and text bounds OK
+PASS chrome_en_data_31.pdf 1 page 594.96 841.92 pt data 31 10 open 31 content and text bounds OK
+PASS chrome_en_research_none.pdf 1 page 594.96 841.92 pt research 21 12 open none content and text bounds OK
+PASS chrome_en_research_2.pdf 1 page 594.96 841.92 pt research 21 12 open 2 content and text bounds OK
+PASS chrome_en_research_1.pdf 1 page 594.96 841.92 pt research 21 12 open 1 content and text bounds OK
+PASS chrome_en_research_21.pdf 1 page 594.96 841.92 pt research 21 12 open 21 content and text bounds OK
+PASS chrome_en_interaction_none.pdf 1 page 594.96 841.92 pt interaction 32 10 open none content and text bounds OK
+PASS chrome_en_interaction_3.pdf 1 page 594.96 841.92 pt interaction 32 10 open 3 content and text bounds OK
+PASS chrome_en_interaction_2.pdf 1 page 594.96 841.92 pt interaction 32 10 open 2 content and text bounds OK
+PASS chrome_en_interaction_32.pdf 1 page 594.96 841.92 pt interaction 32 10 open 32 content and text bounds OK
+PASS msedge_zh_all_none.pdf 1 page 594.96 841.92 pt all 321 15 open none content and text bounds OK
+PASS msedge_zh_all_3.pdf 1 page 594.96 841.92 pt all 321 15 open 3 content and text bounds OK
+PASS msedge_zh_all_2.pdf 1 page 594.96 841.92 pt all 321 15 open 2 content and text bounds OK
+PASS msedge_zh_all_32.pdf 1 page 594.96 841.92 pt all 321 15 open 32 content and text bounds OK
+PASS msedge_zh_all_1.pdf 1 page 594.96 841.92 pt all 321 15 open 1 content and text bounds OK
+PASS msedge_zh_all_31.pdf 1 page 594.96 841.92 pt all 321 15 open 31 content and text bounds OK
+PASS msedge_zh_all_21.pdf 1 page 594.96 841.92 pt all 321 15 open 21 content and text bounds OK
+PASS msedge_zh_all_321.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS msedge_zh_data_none.pdf 1 page 594.96 841.92 pt data 31 10 open none content and text bounds OK
+PASS msedge_zh_data_3.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS msedge_zh_data_1.pdf 1 page 594.96 841.92 pt data 31 10 open 1 content and text bounds OK
+PASS msedge_zh_data_31.pdf 1 page 594.96 841.92 pt data 31 10 open 31 content and text bounds OK
+PASS msedge_zh_research_none.pdf 1 page 594.96 841.92 pt research 21 12 open none content and text bounds OK
+PASS msedge_zh_research_2.pdf 1 page 594.96 841.92 pt research 21 12 open 2 content and text bounds OK
+PASS msedge_zh_research_1.pdf 1 page 594.96 841.92 pt research 21 12 open 1 content and text bounds OK
+PASS msedge_zh_research_21.pdf 1 page 594.96 841.92 pt research 21 12 open 21 content and text bounds OK
+PASS msedge_zh_interaction_none.pdf 1 page 594.96 841.92 pt interaction 32 10 open none content and text bounds OK
+PASS msedge_zh_interaction_3.pdf 1 page 594.96 841.92 pt interaction 32 10 open 3 content and text bounds OK
+PASS msedge_zh_interaction_2.pdf 1 page 594.96 841.92 pt interaction 32 10 open 2 content and text bounds OK
+PASS msedge_zh_interaction_32.pdf 1 page 594.96 841.92 pt interaction 32 10 open 32 content and text bounds OK
+PASS msedge_en_all_none.pdf 1 page 594.96 841.92 pt all 321 15 open none content and text bounds OK
+PASS msedge_en_all_3.pdf 1 page 594.96 841.92 pt all 321 15 open 3 content and text bounds OK
+PASS msedge_en_all_2.pdf 1 page 594.96 841.92 pt all 321 15 open 2 content and text bounds OK
+PASS msedge_en_all_32.pdf 1 page 594.96 841.92 pt all 321 15 open 32 content and text bounds OK
+PASS msedge_en_all_1.pdf 1 page 594.96 841.92 pt all 321 15 open 1 content and text bounds OK
+PASS msedge_en_all_31.pdf 1 page 594.96 841.92 pt all 321 15 open 31 content and text bounds OK
+PASS msedge_en_all_21.pdf 1 page 594.96 841.92 pt all 321 15 open 21 content and text bounds OK
+PASS msedge_en_all_321.pdf 1 page 594.96 841.92 pt all 321 15 open 321 content and text bounds OK
+PASS msedge_en_data_none.pdf 1 page 594.96 841.92 pt data 31 10 open none content and text bounds OK
+SEARCH msedge_en_data_3.pdf PyMuPDF + pypdf: Traffic model yes / Route design no / R2 no
+PASS msedge_en_data_3.pdf 1 page 594.96 841.92 pt data 31 10 open 3 content and text bounds OK
+PASS msedge_en_data_1.pdf 1 page 594.96 841.92 pt data 31 10 open 1 content and text bounds OK
+PASS msedge_en_data_31.pdf 1 page 594.96 841.92 pt data 31 10 open 31 content and text bounds OK
+PASS msedge_en_research_none.pdf 1 page 594.96 841.92 pt research 21 12 open none content and text bounds OK
+PASS msedge_en_research_2.pdf 1 page 594.96 841.92 pt research 21 12 open 2 content and text bounds OK
+PASS msedge_en_research_1.pdf 1 page 594.96 841.92 pt research 21 12 open 1 content and text bounds OK
+PASS msedge_en_research_21.pdf 1 page 594.96 841.92 pt research 21 12 open 21 content and text bounds OK
+PASS msedge_en_interaction_none.pdf 1 page 594.96 841.92 pt interaction 32 10 open none content and text bounds OK
+PASS msedge_en_interaction_3.pdf 1 page 594.96 841.92 pt interaction 32 10 open 3 content and text bounds OK
+PASS msedge_en_interaction_2.pdf 1 page 594.96 841.92 pt interaction 32 10 open 2 content and text bounds OK
+PASS msedge_en_interaction_32.pdf 1 page 594.96 841.92 pt interaction 32 10 open 32 content and text bounds OK
+PASS 80 additional generated print states

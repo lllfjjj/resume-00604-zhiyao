@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+ <defs>
+   <linearGradient id="g" x2=".8" y2="1"><stop stop-color="#ffeabf"/><stop offset="1" stop-color="#ffb083"/></linearGradient>
+   <clipPath id="paper"><path d="M58 67L152 42L248 70L335 52L370 219L247 243L137 211L23 231Z"/></clipPath>
+   <path id="line" d="M-35 127Q81 103 37 49T140 -10T320 33T446 -18"/>
+   <g id="pin">
+     <ellipse rx="24" ry="7" cx="9" fill="#b15334" opacity=".32"/>
+     <path fill="#e84322" d="M0 0Q-35 -33 -35 -58A35 35 0 0 1 35 -58Q35 -35 0 0"/>
+     <path fill="#ff6235" d="M0 0Q-35 -33 -35 -58A35 35 0 0 1 7 -92C-22 -78 -20 -37 0 0"/>
+     <circle cx="0" cy="-58" r="14" fill="#fffaf3"/>
+   </g>
+ </defs>
+ <path fill="url(#g)" d="M0 0H400V280H0Z"/>
+ <g stroke="#fff8e4" stroke-width="2" opacity=".6" fill="none"><use href="#line"/><use href="#line" y="10"/><use href="#line" y="21"/><use href="#line" y="36"/><use href="#line" transform="rotate(180 200 140)"/><use href="#line" transform="translate(0 -15) rotate(180 200 140)"/><use href="#line" transform="translate(0 -31) rotate(180 200 140)"/></g>
+ <g transform="rotate(-6 200 140)">
+ <path fill="#cf6a42" opacity=".37" d="M22 242L144 225L250 259L385 235L337 64L59 73Z"/>
+ <g clip-path="url(#paper)">
+   <path fill="#fff4cf" d="M0 0H400V280H0Z"/>
+   <path fill="#97cc8a" d="M10 157L53 125L108 175L94 244H10ZM223 105L285 109L263 53L177 23ZM340 187L383 175V237H307Z"/>
+   <path fill="none" stroke="#76bdeb" stroke-width="30" d="M146 2Q70 71 177 107T210 194T300 288"/>
+   <path fill="none" stroke="white" stroke-width="9" d="M44 74L192 187L337 111M27 186L157 143L287 172L329 209M92 35L141 90L170 132L154 221M211 38L248 140L211 234M310 13L284 125L353 148M12 117L91 97L160 55M69 228L86 144L109 116M280 260L296 179L358 86"/>
+   <path d="M152 41L137 221L246 249L249 57" fill="#ba6a36" opacity=".16"/>
+   <path d="M137 218L152 42M247 251L248 68" stroke="white" stroke-opacity=".7" stroke-width="3"/>
+   <path d="M89 176L135 161L156 179Q175 200 196 178L235 145L268 150L285 119" stroke="#205acb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 13" fill="none"/>
+ </g>
+ <path d="M58 67L152 42L248 70L335 52L370 219L247 243L137 211L23 231Z" fill="none" stroke="#fffdf5" stroke-width="6" stroke-linejoin="round"/>
+ <circle cx="89" cy="176" r="11" stroke="white" stroke-width="5" fill="#326be5"/>
+ <use href="#pin" x="285" y="119"/>
+ <g transform="translate(314 220)"><circle r="34" fill="#ca6436" cy="5"/><circle r="32" fill="#1948a2" stroke="#fff" stroke-width="6"/><path fill="white" d="M-15 19L-7 -5L16 -20L7 5Z"/><path fill="#fb6332" d="M-7 -5L16 -20L7 5Z"/><circle r="3.5" fill="#1948a2"/></g>
+ </g>
+</svg>

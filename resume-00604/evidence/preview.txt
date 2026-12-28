@@ -1,0 +1,4 @@
+chrome 159.0.8154.113 BEFORE {"offline":true,"lang":"en","theme":"dark","data":true,"expanded":true,"evidence":["evidence-R3"],"totals":[2,10],"visible":["R3","R1"],"projects":2}
+chrome PASS chrome://print/ A4 / Save as PDF / Cancel beforeprint -> afterprint AFTER {"offline":true,"lang":"en","theme":"dark","data":true,"expanded":true,"evidence":["evidence-R3"],"totals":[2,10],"visible":["R3","R1"],"projects":2}
+edge 159.0.4402.78 BEFORE {"offline":true,"lang":"en","theme":"dark","data":true,"expanded":true,"evidence":["evidence-R3"],"totals":[2,10],"visible":["R3","R1"],"projects":2}
+edge PASS edge://print/ A4 / Save as PDF / Cancel beforeprint -> afterprint AFTER {"offline":true,"lang":"en","theme":"dark","data":true,"expanded":true,"evidence":["evidence-R3"],"totals":[2,10],"visible":["R3","R1"],"projects":2}
